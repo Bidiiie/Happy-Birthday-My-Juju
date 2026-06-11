@@ -1,0 +1,431 @@
+
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday My Juju ❤️</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(135deg,#ff9ecf,#ffd6e8,#fff0f5);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    text-align:center;
+    z-index:10;
+    color:black;
+}
+
+h1{
+    font-size:4rem;
+    text-shadow:0 0 20px rgba(255,255,255,0.8);
+    animation:glow 2s infinite alternate;
+}
+
+h2{
+    margin-top:10px;
+    font-size:2rem;
+    color:white;
+}
+
+.message{
+    margin-top:20px;
+    font-size:1.2rem;
+    max-width:700px;
+    padding:20px;
+    background:rgba(000,000,000,0.15);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #fff;
+    }
+    to{
+        text-shadow:0 0 30px #fff,
+                     0 0 50px #ff5ca8;
+    }
+}
+
+/* BALON */
+.balloon{
+    position:absolute;
+    bottom:-200px;
+    width:70px;
+    height:90px;
+    border-radius:50%;
+    animation:floatUp linear infinite;
+}
+
+.balloon::after{
+    content:"";
+    position:absolute;
+    width:2px;
+    height:100px;
+    background:black;
+    left:50%;
+    top:90px;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(0);
+    }
+    to{
+        transform:translateY(-130vh);
+    }
+}
+
+/* HATI */
+.heart{
+    position:absolute;
+    color:#ff3b8d;
+    animation:fall linear infinite;
+    opacity:0.8;
+}
+
+@keyframes fall{
+    from{
+        transform:translateY(-100px);
+    }
+    to{
+        transform:translateY(110vh);
+    }
+}
+
+/* POPUP */
+.popup{
+    position:fixed;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    background:black;
+    color:#ff4f95;
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(0,0,0,.2);
+    z-index:100;
+}
+
+.popup button{
+    margin-top:15px;
+    padding:10px 25px;
+    border:none;
+    border-radius:30px;
+    background:#ff4f95;
+    color:black;
+    cursor:pointer;
+}
+
+@media(max-width:768px){
+    h1{
+        font-size:2.5rem;
+    }
+
+    h2{
+        font-size:1.5rem;
+    }
+
+    .message{
+        width:90%;
+        font-size:1rem;
+    }
+.countdown{
+    margin-top:20px;
+    margin-bottom:20px;
+    font-size:2rem;
+    font-weight:bold;
+    color:#fff;
+    text-shadow:0 0 15px #ff4f95;
+    background:rgba(255,255,255,0.15);
+    padding:15px;
+    border-radius:15px;
+}	
+.blurred{
+    filter:blur(12px);
+    transition:0.8s;
+}
+
+.unblur{
+    filter:blur(0px);
+}
+.photoPopup{
+
+    display:none;
+
+    position:fixed;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    width:350px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    z-index:9999;
+
+    box-shadow:0 0 30px rgba(0,0,0,.3);
+}
+
+.photoPopup img{
+
+    width:100%;
+
+    border-radius:15px;
+}
+
+.photoPopup button{
+
+    margin-top:15px;
+
+    padding:10px 20px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#ff5ca8;
+
+    color:white;
+
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<!-- MUSIK -->
+<audio autoplay loop>
+    <!-- GANTI DENGAN LINK MP3 HAPPY BIRTHDAY PIANO -->
+    <source src="https://www.image2url.com/r2/default/audio/1781181431167-3c050b96-43d5-405e-a42d-90dfd3c08b85.mp3" type="audio/mpeg">
+</audio>
+
+<!-- POPUP -->
+<div id="mainContent" class="blurred">
+
+    <div class="container">
+        <h1>🎉 Happy Birthday 🎉</h1>
+        <h2>JUJU ❤️</h2>
+
+        <div id="countdown" class="countdown"></div>
+
+        <div class="message">
+            Selamat ulang tahun, cintaku.
+
+	Banyak orang akan mendoakanmu panjang umur, sehat, dan bahagia. Tapi hari ini aku hanya ingin berterima kasih kepada waktu, karena dari miliaran kemungkinan yang ada di dunia ini, waktu memilih menghadirkanmu.
+
+	Kamu mungkin mengira hari ini hanya tentang bertambahnya usia. Padahal bagiku, hari ini adalah peringatan bahwa dunia pernah membuat keputusan terbaiknya: menciptakan seseorang yang mampu membuat hari-hariku terasa lebih hidup.
+
+	Jika suatu hari nanti semua kenangan kita menghilang, aku yakin aku akan jatuh cinta padamu lagi. Bukan karena aku mengingat siapa dirimu, tetapi karena hatiku akan selalu menemukan jalan pulang yang sama.
+
+	Terima kasih karena telah menjadi alasan mengapa kata "rumah" tidak lagi merujuk pada sebuah tempat, melainkan pada seseorang.
+
+	Selamat ulang tahun. Semoga semesta selalu memperlakukanmu selembut caramu memperlakukanku. ❤️✨
+        </div>
+    </div>
+<div class="popup" id="popup">
+
+    <h2>🎂 Happy Birthday Juju ❤️</h2>
+
+    <p>
+        Ada beberapa kejutan spesial untukmu...
+    </p>
+
+    <button onclick="startSurprise()">
+        Buka Surprise
+    </button>
+
+</div>
+
+<div class="photoPopup" id="photo1">
+
+    <img src="foto1.jpg">
+
+    <h3>❤️ Kenangan Pertama ❤️</h3>
+
+    <button onclick="nextPhoto(1,2)">
+        Selanjutnya
+    </button>
+
+</div>
+
+<div class="photoPopup" id="photo2">
+
+    <img src="foto2.jpg">
+
+    <h3>🌹 Senyum Favoritku 🌹</h3>
+
+    <button onclick="nextPhoto(2,3)">
+        Selanjutnya
+    </button>
+
+</div>
+
+<div class="photoPopup" id="photo3">
+
+    <img src="https://i.ibb.co.com/BHfPRLtC/7485f9bd-5607-4b5b-8a8f-d8bb59bcd4f5.png">
+
+    <h3>✨ Happy Birthday Juju ✨</h3>
+
+    <button onclick="finishSurprise()">
+        Mulai Pesta
+    </button>
+
+</div>
+
+<script>
+
+function startSurprise(){
+
+    document.getElementById("popup").style.display="none";
+
+    document.getElementById("photo1").style.display="block";
+
+}
+
+function nextPhoto(current,next){
+
+    document.getElementById(
+        "photo"+current
+    ).style.display="none";
+
+    document.getElementById(
+        "photo"+next
+    ).style.display="block";
+}
+
+function finishSurprise(){
+
+    document.getElementById("photo3").style.display="none";
+
+    document.getElementById("mainContent")
+    .classList.remove("blurred");
+
+    document.getElementById("mainContent")
+    .classList.add("unblur");
+}
+function closePopup(){
+    document.getElementById("popup").style.display="none";
+}
+
+// BALON
+const colors=[
+'#ff5ca8',
+'#ff8ac6',
+'#ffd166',
+'#ff6b6b',
+'#ffffff'
+];
+
+for(let i=0;i<25;i++){
+
+    let balloon=document.createElement('div');
+    balloon.classList.add('balloon');
+
+    balloon.style.left=Math.random()*100+'vw';
+    balloon.style.background=
+    colors[Math.floor(Math.random()*colors.length)];
+
+    balloon.style.animationDuration=
+    (10+Math.random()*10)+'s';
+
+    balloon.style.opacity=Math.random();
+
+    document.body.appendChild(balloon);
+}
+
+// HATI
+for(let i=0;i<40;i++){
+
+    let heart=document.createElement('div');
+
+    heart.classList.add('heart');
+    heart.innerHTML='❤';
+
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.fontSize=
+    (15+Math.random()*25)+'px';
+
+    heart.style.animationDuration=
+    (5+Math.random()*8)+'s';
+
+    heart.style.animationDelay=
+    Math.random()*5+'s';
+
+    document.body.appendChild(heart);
+}
+// 14 June 2026
+const birthdayDate = new Date("June 14, 2026 00:00:00").getTime();
+
+const countdown = setInterval(() => {
+
+    const now = new Date().getTime();
+    const distance = birthdayDate - now;
+
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor(
+        (distance % (1000 * 60 * 60 * 24)) /
+        (1000 * 60 * 60)
+    );
+
+    const minutes = Math.floor(
+        (distance % (1000 * 60 * 60)) /
+        (1000 * 60)
+    );
+
+    const seconds = Math.floor(
+        (distance % (1000 * 60)) / 1000
+    );
+
+    document.getElementById("countdown").innerHTML =
+        `🎂 ${days} Hari ${hours} Jam ${minutes} Menit ${seconds} Detik Lagi`;
+
+    if(distance < 0){
+
+        clearInterval(countdown);
+
+        document.getElementById("countdown").innerHTML =
+        "🎉 Selamat Ulang Tahun Juju! 🎉";
+
+        // Efek confetti sederhana
+        for(let i=0;i<100;i++){
+
+            let confetti = document.createElement("div");
+
+            confetti.innerHTML = "🎊";
+            confetti.style.position = "absolute";
+            confetti.style.left = Math.random()*100+"vw";
+            confetti.style.top = Math.random()*100+"vh";
+            confetti.style.fontSize = "30px";
+
+            document.body.appendChild(confetti);
+        }
+    }
+
+},1000);
+</script>
+
+</body>
+</html>
